@@ -1,0 +1,8 @@
+services:
+  cdek-llm-bot:
+    build: .
+    container_name: cdek-llm-bot
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
